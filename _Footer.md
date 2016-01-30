@@ -1,1 +1,1 @@
-Bellcodo is in association with Expedia Inc. and CoderDojo.
+Bellcodo is in association with Expedia Inc. and [CoderDojo](https://coderdojo.com/).
