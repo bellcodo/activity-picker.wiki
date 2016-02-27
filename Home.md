@@ -10,6 +10,12 @@ tynker
 codeacademy
 ```
 
+```
+10fastfingers.com
+typing.lk
+typing.com/games
+typingclub.com
+```
 * Commit the file.
 * Navigate to [codeskulptor](codeskulptor.org).
 * Select all the inner welcome code and delete it.
