@@ -119,6 +119,7 @@ print "The thing we are going to do: " + going_to_do
 ```
 
 * Ok buckle up!
+* Reference [link](https://docs.python.org/2/howto/urllib2.html)
 * Next up, 
     * `import urllib2`
     * GET request to copy the list from github raw.
