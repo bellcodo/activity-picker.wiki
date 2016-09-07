@@ -1,14 +1,34 @@
-### fluffy-octo-guacamole
+### hello-dojo-universe
 * First repo for the dojo!
-  * [ link ](../../fluffy-octo-guacamole)
-  * [ wiki ](../../fluffy-octo-guacamole/wiki)
+  * [ link ](../../hello-dojo-universe)
+  * [ wiki ](../../hello-dojo-universe/wiki)
 
-### potential-octo-chainsaw
+### activity-picker
 * `activity_picker` module using random and urllib2.
-  * [ link ](../../potential-octo-chainsaw)
-  * [ wiki ](../../potential-octo-chainsaw/wiki)
+  * [ link ](../../activity-picker)
+  * [ wiki ](../../activity-picker/wiki)
+
+### building-a-webapp
+* Building a webapp! Using heroku and deploy pipeline.
+  * [ link ](../../building-a-webapp)
+  * [ wiki ](../../building-a-webapp/wiki)
 
 ### supreme-system
-* Building a webapp! Using heroku and deploy pipeline.
+* django tutorial webapp
   * [ link ](../../supreme-system)
   * [ wiki ](../../supreme-system/wiki)
+
+### laughing-meme
+* typing picker module using random and urllib2.
+  * [ link ](../../laughing-meme)
+  * [ wiki ](../../laughing-meme/wiki)
+
+### refactored-octo-robot
+* typing picker released to profile in webapp
+  * [ link ](../../refactored-octo-robot)
+  * [ wiki ](../../refactored-octo-robot/wiki)
+
+### ideal-octo-spoon
+* what it means to exist virtually --profile in webapp
+  * [ link ](../../ideal-octo-spoon)
+  * [ wiki ](../../ideal-octo-spoon/wiki)
